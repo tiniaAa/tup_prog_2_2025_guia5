@@ -14,11 +14,14 @@ namespace Ejercicio3
         {
             List<Vehiculo> vehiculos = new List<Vehiculo>();
 
-
             #region Importar vehiculos y multas     
             #endregion
-            Regex regex = new Regex(@"");
+            Regex regex = new Regex(@"<Multa> [\s\S]*? <Multa>", RegexOptions.IgnoreCase);
+
+
             Match math = regex.Match(textBox1.Text);
+
+
 
             while (math.Success)
             {
@@ -42,7 +45,7 @@ namespace Ejercicio3
 
                 }
 
-                math =math.NextMatch();
+                math=math.NextMatch();
             }
 
             #region imprimir vehiculos 

@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Ejercicio3.Models
 {
-    internal interface IImportable
+    public interface IImportable
     {
         public bool Importar(string xmlss);
 
